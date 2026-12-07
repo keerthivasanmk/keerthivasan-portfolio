@@ -218,6 +218,24 @@ export const projects = [
             'Semantic portfolio knowledge retrieval & persona prompting',
             'Responsive glassmorphism dark-mode conversational UI'
         ]
+    },
+    {
+        id: 'rag-knowledge-base',
+        title: 'RAG Knowledge Base',
+        subtitle: 'Retrieval-Augmented Generation Assistant',
+        type: 'AI & Web Application',
+        category: 'AI & LLM',
+        overview: 'An intelligent Retrieval-Augmented Generation (RAG) knowledge base application that enables semantic document indexing, vector similarity search, and context-grounded AI question answering.',
+        roleAndContributions: 'Designed and built the end-to-end RAG pipeline including document ingestion and chunking, embedding generation, semantic retrieval, context-augmented LLM prompting, and a responsive web interface deployed on Vercel.',
+        technologies: ['Next.js', 'React', 'Tailwind CSS', 'RAG', 'AI/LLM', 'REST APIs', 'Vercel'],
+        githubUrl: 'https://github.com/keerthivasanmk/RAG-knowledge-base',
+        liveUrl: 'https://rag-knowledge-base-nu.vercel.app/',
+        highlights: [
+            'Document ingestion, chunking & semantic indexing pipeline',
+            'Vector similarity retrieval for context-grounded AI answers',
+            'Context-augmented LLM prompting to reduce hallucinations',
+            'Clean, responsive interactive Q&A web interface'
+        ]
     }
 ];
 
